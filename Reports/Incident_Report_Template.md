@@ -6,7 +6,7 @@
 - **Incident ID:** SOC-IR-001  
 - **Date & Time:** 15 December 2025  
 - **Reported By:** SOC Monitoring / Manual Analysis  
-- **Analyst Name:** Sumit Ubale  
+- **Analyst Name:** Zaid Sayyed  
 - **Severity Level:** Low  
 - **Incident Status:** Closed  
 
